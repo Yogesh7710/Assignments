@@ -1,0 +1,8 @@
+# Pinned environment for the e-commerce orders data mining project
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.5.2
+matplotlib==3.9.2
+scipy==1.14.1
+jupyterlab==4.5.2
+jupytext==1.19.8
