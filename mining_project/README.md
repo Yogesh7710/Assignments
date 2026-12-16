@@ -38,8 +38,7 @@ questions:
 └── README.md
 ```
 
-Each notebook is paired with a `.py` source (jupytext percent format)
-next to the `.ipynb`, so diffs stay readable.
+
 
 ## Getting started
 
