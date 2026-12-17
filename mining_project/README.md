@@ -34,7 +34,6 @@ questions:
 ├── outputs/tables/model_results.csv # 5-model comparison
 ├── figures/                         # all report figures (300 dpi)
 ├── requirements.txt
-├── LICENSE
 └── README.md
 ```
 
@@ -42,11 +41,9 @@ questions:
 
 ## Getting started
 
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt jupyterlab
 jupyter lab notebooks/        # run 01 -> 04 in order
-```
 
 ## Findings at a glance
 
